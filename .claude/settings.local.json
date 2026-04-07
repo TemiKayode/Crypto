@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python -m pytest tests/ -v)",
+      "Bash(python -m pytest tests/ -q)",
+      "Bash(python main.py validate)",
+      "Bash(pip show:*)",
+      "Bash(python -c \"import openclaw_sdk; print\\(dir\\(openclaw_sdk\\)\\)\")",
+      "Bash(python -m openclaw_sdk --help)"
+    ]
+  }
+}
